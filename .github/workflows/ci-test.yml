@@ -32,7 +32,7 @@ jobs:
           persist-credentials: false
 
       - name: Install uv
-        uses: astral-sh/setup-uv@v10.4.0
+        uses: astral-sh/setup-uv@v10.4.1
 
       - name: Install Project
         run: uv sync --locked
@@ -42,7 +42,7 @@ jobs:
         run: sudo apt-get update && sudo apt-get install -y zsh
     
       - name: Run Pre-commit
-        uses: j178/prek-action@v3.1.1
+        uses: j178/prek-action@v3.1.2
 
       - name: Run Tests
         run: uv run pytest .
